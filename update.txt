@@ -42,27 +42,27 @@
 + The Grave Scrolls (forge/neoforge): ../TGS-1.0.3-forge-1.20.1.jar -> TGS-1.1-mcForge1.20.1.jar
 + Nyctophobia (Forge): ../nyctophobia-forge-mc1.20.1-2.0.0.jar -> nyctophobia-forge-mc1.20.1-2.0.1.jar
 + Homesteads - Villager Expansion & New Professions: ../homesteads-2.0.1-for-forge-1.20.1.jar -> homesteads-3.0.0-for-forge-1.20.1.jar
-MonoLib: ../monolib-forge-1.20.1-4.1.0.jar -> monolib-forge-1.20.1-4.1.2.jar
-Loot Integrations: Randomized Loot Compatibility: ../lootintegrations_vanilla-1.7.jar -> lootintegrations_vanilla-1.8.jar
-Moonlight Lib: ../moonlight-1.20-2.16.35-forge.jar -> moonlight-1.20-2.16.39-forge.jar
-Untitled Duck Mod (Forge): ../untitledduckmod-1.7.0-forge-1.20.1.jar -> untitledduckmod-1.7.0-fix-forge-1.20.1.jar
-ForgeEndertech: ../ForgeEndertech-1.20.1-11.1.11.1-build.2351.jar -> ForgeEndertech-1.20.1-11.1.11.2-build.2374.jar
-One Enough Lib: ../OELib-forge-1.20.1-0.2.4.1.jar -> oelib-forge-1.20.1-0.3.2.jar
-Saint's Dragons: ../saintsdragons-0.9.52+forge-1.20.1.jar -> saintsdragons-0.9.88+forge-1.20.1.jar
-ParCool+ / Compatibility Addon: ../ParCool-CompatibilityAddon-1.20.1-3.4.1.5-1.1.jar -> ParCool-CompatibilityAddon-1.20.1-4.0.1.3-1.0.jar
-Picture Mode: ../picturemode-forge-1.1.6+1.20.1.jar -> picturemode-forge-1.1.8-1.20.1.jar
-Structure Essentials: ../structureessentials-1.20.1-5.0.jar -> structureessentials-1.20.1-5.1.jar
-Lios Hobbit Hill Village: ../hobbit_hill_village-0.0.4.jar -> hobbit_hill_village-0.0.5.jar
-Loot Integrations: ../lootintegrations-1.20.1-4.7.jar -> lootintegrations-1.20.1-4.9.jar
-Lisa (Inspired by the interactive teaser "P.T."): ../lisa-2.0.6.jar -> lisa-2.0.15.jar
-Medical Remedies (Formerly Marbled's First Aid): ../marbledsfirstaid-1.20.1forge-1.2.1.0.jar -> marbledsfirstaid-1.20.1forge-1.3.0.0.jar
-Particular Ô£¿ Reforged: ../particular-1.20.1-Forge-1.5.7.jar -> particular-1.20.1-Forge-1.6.1.jar
++ MonoLib: ../monolib-forge-1.20.1-4.1.0.jar -> monolib-forge-1.20.1-4.1.2.jar
++ Loot Integrations: Randomized Loot Compatibility: ../lootintegrations_vanilla-1.7.jar -> lootintegrations_vanilla-1.8.jar
++ Moonlight Lib: ../moonlight-1.20-2.16.35-forge.jar -> moonlight-1.20-2.16.39-forge.jar
++ Untitled Duck Mod (Forge): ../untitledduckmod-1.7.0-forge-1.20.1.jar -> untitledduckmod-1.7.0-fix-forge-1.20.1.jar
++ ForgeEndertech: ../ForgeEndertech-1.20.1-11.1.11.1-build.2351.jar -> ForgeEndertech-1.20.1-11.1.11.2-build.2374.jar
++ One Enough Lib: ../OELib-forge-1.20.1-0.2.4.1.jar -> oelib-forge-1.20.1-0.3.2.jar
++ Saint's Dragons: ../saintsdragons-0.9.52+forge-1.20.1.jar -> saintsdragons-0.9.88+forge-1.20.1.jar
++ ParCool+ / Compatibility Addon: ../ParCool-CompatibilityAddon-1.20.1-3.4.1.5-1.1.jar -> ParCool-CompatibilityAddon-1.20.1-4.0.1.3-1.0.jar
++ Picture Mode: ../picturemode-forge-1.1.6+1.20.1.jar -> picturemode-forge-1.1.8-1.20.1.jar
++ Structure Essentials: ../structureessentials-1.20.1-5.0.jar -> structureessentials-1.20.1-5.1.jar
++ Lios Hobbit Hill Village: ../hobbit_hill_village-0.0.4.jar -> hobbit_hill_village-0.0.5.jar
++ Loot Integrations: ../lootintegrations-1.20.1-4.7.jar -> lootintegrations-1.20.1-4.9.jar
++ Lisa (Inspired by the interactive teaser "P.T."): ../lisa-2.0.6.jar -> lisa-2.0.15.jar
++ Medical Remedies (Formerly Marbled's First Aid): ../marbledsfirstaid-1.20.1forge-1.2.1.0.jar -> marbledsfirstaid-1.20.1forge-1.3.0.0.jar
++ Particular Ô£¿ Reforged: ../particular-1.20.1-Forge-1.5.7.jar -> particular-1.20.1-Forge-1.6.1.jar
 EverFurnace: ../everfurnace-1.20.1-3.2.0.jar -> everfurnace-1.20.1-3.3.0.jar
 Oceanic Delight: ../oceanic_delight-1.0.3-forge-1.20.1.jar -> oceanic_delight-1.0.4-forge-1.20.1.jar
 Supplementaries: ../supplementaries-1.20-3.1.43-forge.jar -> supplementaries-1.20-3.1.45-forge.jar
 Knight Lib: ../knightlib-forge-1.20.1-2.0.0.jar -> knightlib-forge-1.20.1-2.1.0.jar
 Fantasy Armor (Medieval Series): ../fantasy_armor-forge-1.2.4-1.20.1.jar -> fantasy-armor-1.3.1-1.20.1-forge.jar
-Platform: ../Platform-forge-1.20.1-1.3.4.jar -> Platform-forge-1.20.1-1.4.2.jar
++ Platform: ../Platform-forge-1.20.1-1.3.4.jar -> Platform-forge-1.20.1-1.4.2.jar
 Cupboard: ../cupboard-1.20.1-4.1.jar -> cupboard-1.20.1-4.2.jar
 Sturdy Farmland - Growth Edition: ../dew_drop_farmland_growth-9.0.jar -> dew_drop_farmland_growth-10.0.jar
 Xaero's World Map: ../xaeroworldmap-forge-1.20.1-1.46.0.jar -> xaeroworldmap-forge-1.20.1-1.47.0.jar

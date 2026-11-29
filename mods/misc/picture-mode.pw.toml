@@ -1,13 +1,13 @@
 name = "Picture Mode"
-filename = "../picturemode-forge-1.1.6+1.20.1.jar"
+filename = "../picturemode-forge-1.1.8-1.20.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "ed075fed82c1f3e9fc62c2b385a9d5204882863b"
+hash = "91dfab77baf907af674f8028b6f3a78441f9f09c"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8359740
+file-id = 9549654
 project-id = 1461755
