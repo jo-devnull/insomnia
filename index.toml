@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/backpacked.backpack.toml"
+hash = "76405c1e7ba9db4045982f09cac6549feed90b4bd0181957fe775fbb82893260"
+
+[[files]]
 file = "config/biome_replacer.properties"
 hash = "a29120a7deb7e407656c7b614fcca376b412249ba43e503e1fd962ffb4df6779"
 
@@ -44,10 +48,6 @@ file = "config/incontrol/spawner.json"
 hash = "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
 
 [[files]]
-file = "config/lithium.properties"
-hash = "ffc79d59723eaee9951360c633a3e204888d70e99cf16a95e695c62ed4c7a2f6"
-
-[[files]]
 file = "config/lmft.json"
 hash = "616b89227e557c16754a9d89ac5b28bf18da1607cea770e2b92eb95a91c6538e"
 
@@ -69,7 +69,7 @@ hash = "8dc3f89c6e6e41c31b296d644babb40c7bc76d87c7ac05e48d371cb33198510a"
 
 [[files]]
 file = "config/resourcepackoverrides.json"
-hash = "2f6ed2ff379d94ea9f9c5310444bb9d4b16a47b5e32566ea73cba0789783039a"
+hash = "7dfb326eca77ccb4ef3691521f760f803d4425835a8351079c524c52e85bf630"
 
 [[files]]
 file = "config/sidebar_buttons.json"
@@ -199,11 +199,6 @@ hash = "05dd3cb8dac4da42a5d849968bd6b222d7fef575acfca82e07269c1f0ac488d8"
 metafile = true
 
 [[files]]
-file = "mods/cooking/dungeons-delight.pw.toml"
-hash = "71654980073945123d04015f48e5019644339b8b1975fd6103bedb1c15687a93"
-metafile = true
-
-[[files]]
 file = "mods/cooking/farmers-delight.pw.toml"
 hash = "42d8b7e764572b026bbd0761be9462bee652f7545b96ed3775d894312235cb3b"
 metafile = true
@@ -231,11 +226,6 @@ metafile = true
 [[files]]
 file = "mods/cooking/rustic-delight.pw.toml"
 hash = "f756af445de4a98728c95856933e22dd8db379710778002735be9fb7709721ef"
-metafile = true
-
-[[files]]
-file = "mods/cooking/salt.pw.toml"
-hash = "e0c383194099d996c26bd15c2f67568efcdd60b0ba426514aeb8f34b779f9972"
 metafile = true
 
 [[files]]
@@ -281,11 +271,6 @@ metafile = true
 [[files]]
 file = "mods/decoration/explosive-enhancement-forge.pw.toml"
 hash = "3fa6035b43fef3534bbb63527a4687249b52b4d923408a73ba8bf7a6016b85ef"
-metafile = true
-
-[[files]]
-file = "mods/decoration/fancy-toasts.pw.toml"
-hash = "6d339f7692cd72b2ef775a2fbe11a70d3ca54d2841ca90effac14bcae36952fc"
 metafile = true
 
 [[files]]
@@ -764,11 +749,6 @@ hash = "d63f55ad3c83e2523f4cfe7a6fd2f9a0a972af0d3b3368443cad058454816647"
 metafile = true
 
 [[files]]
-file = "mods/equipment/ceramic-shears.pw.toml"
-hash = "1f3aee9850d7de0c0c13630911678e86c4ea91ada0e687cc03cb3a26bfc3956a"
-metafile = true
-
-[[files]]
 file = "mods/equipment/comforts.pw.toml"
 hash = "f5ebe849d78646c2032284ba362812fc1d9997b77bf3ca703da538bb70864ce5"
 metafile = true
@@ -834,23 +814,13 @@ hash = "a6c106b6ce8e5e3383bcb1db7896a5ce7fdffc0df7a3d04c700f5e82c8efd624"
 metafile = true
 
 [[files]]
-file = "mods/equipment/tool-belt.pw.toml"
-hash = "75d8c133cbbf96b3c74f2e46907a2ff16c6699961cb129ddda136616f58f52a8"
-metafile = true
-
-[[files]]
-file = "mods/equipment/trimmable-tools.pw.toml"
-hash = "6bb5c927d9970c1749a478de9fc7675dfb1ee1e3328cd0ea09542f5f90feaf8d"
+file = "mods/equipment/traveler-tool-belt.pw.toml"
+hash = "bf6f044a65abe8d8eed7ae383f68a09cb2b0544a91e24c83b975ad8b9f611f93"
 metafile = true
 
 [[files]]
 file = "mods/equipment/xtra-arrows.pw.toml"
 hash = "e37eebb216aeee121038c6767be44d3ba0b4b42d0b463e9c5732b5b8c7170267"
-metafile = true
-
-[[files]]
-file = "mods/mechanics/aperture-innovations.pw.toml"
-hash = "4887ee739a415c6f577793334b57a757505a30ac487a6d3a81c054f6625d9849"
 metafile = true
 
 [[files]]
@@ -2827,11 +2797,6 @@ metafile = true
 [[files]]
 file = "packs/resources/smooth-drawers.pw.toml"
 hash = "b7916df107dead7f43e2398c0906d5794620e4ee61d3cac17a3fab5359cc215d"
-metafile = true
-
-[[files]]
-file = "packs/resources/tool-belt-retextured.pw.toml"
-hash = "447a75920192f1e57ad35fc30c7803396bddbbb0cd0ac190443568c8917dddf5"
 metafile = true
 
 [[files]]

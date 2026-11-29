@@ -1,0 +1,13 @@
+name = "Traveler Tool Belt"
+filename = "../travelertoolbelt-forge-1.20.1-1.0.8.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/oQxD3huq/versions/dIIzttXf/travelertoolbelt-forge-1.20.1-1.0.8.jar"
+hash-format = "sha512"
+hash = "9b14ed436e8806c1173dcc14b0a41c455cda83544f4c1f043ac2381106738f48a19a170a150c312c48989a45faaf6e5564ea2c0724e33936e1688e1dc4a6f4a7"
+
+[update]
+[update.modrinth]
+mod-id = "oQxD3huq"
+version = "dIIzttXf"
