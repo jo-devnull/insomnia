@@ -1,13 +1,13 @@
 name = "CraftedCore"
-filename = "../craftedcore-5.8.2.jar"
+filename = "../craftedcore-5.8.3.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "5ac49c5ce5342d0595e52b8d65c5345ec23066ee"
+hash = "9306b0947834e52b3027bba65aa8e28ec5aea78a"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 7575385
+file-id = 9372811
 project-id = 923377

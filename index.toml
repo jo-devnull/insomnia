@@ -225,7 +225,7 @@ metafile = true
 
 [[files]]
 file = "mods/cooking/oceanic-delight.pw.toml"
-hash = "a648150bcac35136a22dca2192c629c29b9fdda16d7509253c3f92fbe49c2794"
+hash = "26a86e456b9ffa853c59fafe4c41e9642dcadd29e0931ebb194c314735dff027"
 metafile = true
 
 [[files]]
@@ -285,7 +285,7 @@ metafile = true
 
 [[files]]
 file = "mods/decoration/fancy-toasts.pw.toml"
-hash = "9622a95c9f57625484a9afb99fe8780f37501f271d7262b13a9d7d5f16c338be"
+hash = "6d339f7692cd72b2ef775a2fbe11a70d3ca54d2841ca90effac14bcae36952fc"
 metafile = true
 
 [[files]]
@@ -355,12 +355,12 @@ metafile = true
 
 [[files]]
 file = "mods/decoration/storage-drawers.pw.toml"
-hash = "0e1a09eaf413ba8354a6e539e13092dd6a2b0fb85fb8925a5612a07d66f43f7f"
+hash = "01c2bd8956835dde79608f66d29bd471522d429c9bdb20c84026d9aab11a3cfb"
 metafile = true
 
 [[files]]
 file = "mods/decoration/supplementaries.pw.toml"
-hash = "23a603c3711a92bee4b2c09c7a218702ccd7b62216e6da5794df0b8185db0e56"
+hash = "5264c7c3cbfea07491b6b6014ed8177de3e63c859601847833b39ee0148b53ae"
 metafile = true
 
 [[files]]
@@ -400,7 +400,7 @@ metafile = true
 
 [[files]]
 file = "mods/dependency/baguettelib.pw.toml"
-hash = "0c4b23710edacf76ebf90b64b9e8184d53a1713ed3f54e3a63329b63a8634830"
+hash = "61b81eacd50fa8396e061e4cdde962087e501a79e4ff5720d77982dc7f363716"
 metafile = true
 
 [[files]]
@@ -460,7 +460,7 @@ metafile = true
 
 [[files]]
 file = "mods/dependency/crafted-core.pw.toml"
-hash = "7ea5fafe424a6449b0cbb729dfba0365e09f7a9af65fada2bc6a2ede58a7f217"
+hash = "5fa0e0215b91381821d123b6b114a7483bc2d58e80cf95d87e6fc87f09b82dee"
 metafile = true
 
 [[files]]
@@ -485,7 +485,7 @@ metafile = true
 
 [[files]]
 file = "mods/dependency/cupboard.pw.toml"
-hash = "27ea9e8f9411fada885bf689a389ffddd6e5c32038d1926295d1a0acd9a426c1"
+hash = "3385a5aed45dfe9c69aa5643c951ec147a669467e61d56c938c9f6cf5126ab9c"
 metafile = true
 
 [[files]]
@@ -585,7 +585,7 @@ metafile = true
 
 [[files]]
 file = "mods/dependency/knight-lib.pw.toml"
-hash = "b50d7c742678340af17b06ba0532cee7fc2335f843fdeacf5a61f2a7eab2bb35"
+hash = "9524c02025c4bc365f33a26e3f3f7f427274ee4f680b42178646485fb963510e"
 metafile = true
 
 [[files]]
@@ -930,7 +930,7 @@ metafile = true
 
 [[files]]
 file = "mods/mechanics/minecraft-comes-alive-reborn.pw.toml"
-hash = "ff1d11fe10d178c9daad75f2ce11d933045a704ecb75547fca33870c46bf20ad"
+hash = "a13f90461be20349a88b977e9d4549a2e746bce20db3822e2920c1dc11f945c3"
 metafile = true
 
 [[files]]
@@ -980,7 +980,7 @@ metafile = true
 
 [[files]]
 file = "mods/mechanics/sturdy-farmland-growth-edition.pw.toml"
-hash = "ae47fd36ffdc6710b7e3f1e7375fe03d69b0879dd783c6f20552e537602bd921"
+hash = "5ffa942f97eede80f730c821ceb6240d1b1c0d4b63d9468189330774b0c27ac6"
 metafile = true
 
 [[files]]
@@ -1075,7 +1075,7 @@ metafile = true
 
 [[files]]
 file = "mods/misc/corpse-x-curios-api-compat.pw.toml"
-hash = "5d586fc8d1031f133ac248626bd99e139a513346e0d751cbd2d7e6bc088a3b31"
+hash = "ab783a25dcec26a74b317fc68b44a84927d755d9200015df74e49b0bad510827"
 metafile = true
 
 [[files]]
@@ -1180,7 +1180,7 @@ metafile = true
 
 [[files]]
 file = "mods/misc/itemphysic.pw.toml"
-hash = "839003b3de109b29a22023598c045f51fb8081de4fe4f4bde7010d176d2a5eb5"
+hash = "11053fa8b7f98733a811b7673edfa1e564423dc2b6c8e80b5b68743f8ff00b7b"
 metafile = true
 
 [[files]]
@@ -1200,7 +1200,7 @@ metafile = true
 
 [[files]]
 file = "mods/misc/loot-integrations-better-archeology.pw.toml"
-hash = "ee88cded93e79fcbf4428166473f2ef6f19b17f7d7cb02cd2ff6bce3c6b2d33c"
+hash = "ba55300286e27c816c12996191a147e58b8ac048c11189c7d9e2e8dc112f9a29"
 metafile = true
 
 [[files]]
@@ -1465,7 +1465,7 @@ metafile = true
 
 [[files]]
 file = "mods/mobs/nyfs-spiders.pw.toml"
-hash = "7345ca030199ac72bbca28135b1a467df9656b946b22850d2de16a19baac4ee3"
+hash = "eb42e25fa500ffd254783fa71dc9ba75a2bcb09f9063c43e63e185832758f196"
 metafile = true
 
 [[files]]
@@ -1935,7 +1935,7 @@ metafile = true
 
 [[files]]
 file = "mods/utilities/one-enough-item.pw.toml"
-hash = "8a4e6c6df0a48f509fedcb430c3137f8ce03c3b261e53536c7db49f919dac2fb"
+hash = "3cac2a4c186143403e393fd866c59590e8e55eaef1ec4d2a1f2130b708218f63"
 metafile = true
 
 [[files]]
@@ -2917,4 +2917,4 @@ hash = "2847a1a48f81ec73846f056d05ee099d0c8bf1e1d22d6b88807fe1c1ad573681"
 
 [[files]]
 file = "update.txt"
-hash = "e041bf8beec3a3a2cc424ec1c8485306c6a8ad91b8b5721c02e1711e6a9d1f55"
+hash = "164c1fe330e53ae928326363518b5261e2020c1b0f7a71f4ee800b08dc5d1a43"

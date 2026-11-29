@@ -1,13 +1,13 @@
 name = "Loot Integrations: Better Archeology"
-filename = "../lootintegrations_betterarcheology-1.2.jar"
+filename = "../lootintegrations_betterarcheology-1.4.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "3f4b21264d80964e94d58c5d39133b4381792d89"
+hash = "dc7c3fddd61c29a8d0000dc480771d8788fd897c"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 6168609
+file-id = 8921058
 project-id = 1130800

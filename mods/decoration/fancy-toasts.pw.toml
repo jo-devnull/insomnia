@@ -1,13 +1,13 @@
 name = "Fancy Toasts | Better Advancements"
-filename = "../fancytoasts-1.5.1-forge-1.20.1.jar"
+filename = "../fancytoasts-1.6.0-forge-1.20.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "0f23a334ea9bb49607a5d2f71eb9724969bb2ac4"
+hash = "20ba44e86208d2d3f44e3b1f06e112e19843b9ba"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8767879
+file-id = 9916874
 project-id = 1326436
