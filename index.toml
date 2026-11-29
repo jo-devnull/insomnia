@@ -185,8 +185,8 @@ file = "emi.json"
 hash = "90fe7e9b643b074e808a17cc615877b12581867082275400c6c96f2a4dc5a07b"
 
 [[files]]
-file = "mods.txt"
-hash = "e4100a3a968ba33e5791ded5a375d7c8a903922b1b8f1fca1c35f637aeb76ba9"
+file = "mods.md"
+hash = "c0620a50d6cb84aa480b549c69307a4e3aa392ccea9daa38ecd1ae4a713b7823"
 
 [[files]]
 file = "mods/cooking/brewin-and-chewin.pw.toml"
@@ -2056,6 +2056,11 @@ metafile = true
 [[files]]
 file = "mods/world/terralith.pw.toml"
 hash = "1b81bad0fe3a28327ce59145facea944482f23c4a0ae3641b5a78afda33b0d0a"
+metafile = true
+
+[[files]]
+file = "mods/world/yungs-cave-biomes.pw.toml"
+hash = "379eff87cd328fe5d717cf44e581d584e9cdbea71ce4a8cc13cc92fd30c5e42a"
 metafile = true
 
 [[files]]
