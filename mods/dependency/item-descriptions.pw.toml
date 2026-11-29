@@ -1,6 +1,7 @@
 name = "Item Descriptions"
 filename = "../item-descriptions-2.5.4+1.20.1-forge.jar"
 side = "client"
+pin = true
 
 [download]
 url = "https://cdn.modrinth.com/data/UaizcMKP/versions/LD1xqfoY/item-descriptions-2.5.4%2B1.20.1-forge.jar"

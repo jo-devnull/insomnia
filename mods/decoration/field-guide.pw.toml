@@ -1,13 +1,13 @@
 name = "Field Guide"
-filename = "../fieldguide-forge-1.20.1-1.16.1.jar"
+filename = "../fieldguide-1.26.0+1.20.1-forge.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/72RRCWM6/versions/z9Qsz4sg/fieldguide-forge-1.20.1-1.16.1.jar"
+url = "https://cdn.modrinth.com/data/72RRCWM6/versions/wqIk7eVG/fieldguide-1.26.0%2B1.20.1-forge.jar"
 hash-format = "sha512"
-hash = "10c5ee05b84e1eac9c374523db4b846be0c2a032e3b2c6d6da8a7315922fa1b75fc8b07308141cd4abb6d7fda555ee304aa443b83682d9a15d99c79428fdf8dd"
+hash = "afa9d887ae24fb2510a5afa1272ee109384ca43f853e18a67075d257be0afebc7b36417d5544db7c34ee27b56d564cd9e116bdfb0efdfd1a18cd6725e126b32b"
 
 [update]
 [update.modrinth]
 mod-id = "72RRCWM6"
-version = "z9Qsz4sg"
+version = "wqIk7eVG"

@@ -1,13 +1,13 @@
 name = "Create Low-Heated"
-filename = "../createlowheated-forge-1.20.1-6.0.8-6.jar"
+filename = "../createlowheated-forge-1.20.1-6.0.8-7.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/hd0gHVlC/versions/fbFWva90/createlowheated-forge-1.20.1-6.0.8-6.jar"
+url = "https://cdn.modrinth.com/data/hd0gHVlC/versions/c50Vtvhd/createlowheated-forge-1.20.1-6.0.8-7.jar"
 hash-format = "sha512"
-hash = "a15b4034c2fc43b181433e2003619abd1903e5265ec70e77971823f74b116eb7116184c764fc332fd9c282124372027539ae5846ed55df2137daba481c479799"
+hash = "c51aeaabf045733d541f30fc201611f0b06a3b7e8d0e4af0738e067ec2e10d5a1802019c1e7e7bd734c3a7bf861f3fed69e98fddbf5636e5e39fc228cc3482b7"
 
 [update]
 [update.modrinth]
 mod-id = "hd0gHVlC"
-version = "fbFWva90"
+version = "c50Vtvhd"
