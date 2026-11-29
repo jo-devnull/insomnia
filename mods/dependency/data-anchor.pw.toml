@@ -1,13 +1,13 @@
 name = "Data Anchor"
-filename = "../Data_Anchor-forge-1.20.1-1.0.0.22.jar"
+filename = "../Data_Anchor-forge-1.20.1-1.0.0.24.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/z2XEADmE/versions/xPqKwuPT/Data_Anchor-forge-1.20.1-1.0.0.22.jar"
+url = "https://cdn.modrinth.com/data/z2XEADmE/versions/UPPnQC1K/Data_Anchor-forge-1.20.1-1.0.0.24.jar"
 hash-format = "sha512"
-hash = "5af7f5c1511f9926ca482c2f885e84aa89d68e16a44f4a43fb9c2b8b070bdcecaebf554b839f460afbcc670d9930c8d2a6d7f1e16175fffdfecb49508868a315"
+hash = "cc3fbca7812047ff45508ed875ff437e73c871ceae534234122e31d0052ddef87fb5efa02289e35c8ad31a4e2f31621e51281c5d1be3d923b3aefd9922ddfe17"
 
 [update]
 [update.modrinth]
 mod-id = "z2XEADmE"
-version = "xPqKwuPT"
+version = "UPPnQC1K"

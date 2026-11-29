@@ -1,13 +1,13 @@
 name = "Underlay"
-filename = "../underlay-1.0.4-hotfix.1-forge-mc1.20.1.jar"
+filename = "../underlay-1.0.5-forge-mc1.20.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/iltKD9qU/versions/LWWYTWv1/underlay-1.0.4-hotfix.1-forge-mc1.20.1.jar"
+url = "https://cdn.modrinth.com/data/iltKD9qU/versions/YmDPYesM/underlay-1.0.5-forge-mc1.20.1.jar"
 hash-format = "sha512"
-hash = "9f6db2c9cf4214715b1515ef917339920b254040b41d98e9e9821ed5f7c107d3da95f3e98c58efa9bab0d69835bf5e1b9d3db6cce8ec20fdcfc3506b38a703a5"
+hash = "b21057ffae1cf5b828c4cd21eb520707f3f0938448a7c59f84fce34a4d2972d5bdd1d167be450ff53215d9be634407cc69c80dbb454d1f155e00f540bdfd7414"
 
 [update]
 [update.modrinth]
 mod-id = "iltKD9qU"
-version = "LWWYTWv1"
+version = "YmDPYesM"

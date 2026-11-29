@@ -1,13 +1,13 @@
 name = "Immersive Overlays"
-filename = "../immersiveoverlays-1.8.3+1.20.1-forge.jar"
+filename = "../immersiveoverlays-1.8.7+1.20.1-forge.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/PKoLkD98/versions/UBua8IuG/immersiveoverlays-1.8.3%2B1.20.1-forge.jar"
+url = "https://cdn.modrinth.com/data/PKoLkD98/versions/VfwmwUwz/immersiveoverlays-1.8.7%2B1.20.1-forge.jar"
 hash-format = "sha512"
-hash = "0df6771845b567b6b2cbccfd17ed1ce9b54ec6c9b7ca31866601d52705fdae02c4ce8def9b6019e35c3731179301d435ef4a4f3478e767a57500c9bee31f6692"
+hash = "379d18bb487f4f563317fc03aba30741cb08be3ac3e4a26c4c6daf81ed8c96e05d5f30d3ff217416c9b29cbb08cf1251e837a78b8b475499b7449c3116f99d1e"
 
 [update]
 [update.modrinth]
 mod-id = "PKoLkD98"
-version = "UBua8IuG"
+version = "VfwmwUwz"
