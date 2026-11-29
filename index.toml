@@ -945,7 +945,7 @@ metafile = true
 
 [[files]]
 file = "mods/mechanics/starcatcher.pw.toml"
-hash = "73cd048c0c2f853712139869d1e77f4fad0595be8549579d5e9368fbd29193b8"
+hash = "4cd2d67ee6f83ec029c1b2066c1755a17acc1a8c382bd319083fe1a5b0061d97"
 metafile = true
 
 [[files]]
