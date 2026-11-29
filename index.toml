@@ -200,7 +200,7 @@ metafile = true
 
 [[files]]
 file = "mods/cooking/dungeons-delight.pw.toml"
-hash = "b85f22ef901a15e0128d88f97958976591d19af4e89c3fed23342c0e88709dd4"
+hash = "71654980073945123d04015f48e5019644339b8b1975fd6103bedb1c15687a93"
 metafile = true
 
 [[files]]
@@ -280,7 +280,7 @@ metafile = true
 
 [[files]]
 file = "mods/decoration/explosive-enhancement-forge.pw.toml"
-hash = "a3b3fb75b0d3b89be36989152d4b54e617ca0e8fde3af9e9d7fcdd07dea54102"
+hash = "3fa6035b43fef3534bbb63527a4687249b52b4d923408a73ba8bf7a6016b85ef"
 metafile = true
 
 [[files]]
@@ -405,7 +405,7 @@ metafile = true
 
 [[files]]
 file = "mods/dependency/balm.pw.toml"
-hash = "82198d646f6cdb41807bd810e4f8a4c372516da051f8e6ea0e4ab5f3057546e2"
+hash = "24b9644a81a05577477a03b946901dcdefa8ff9ef49687d69d2fbc1857d95a0f"
 metafile = true
 
 [[files]]
@@ -540,7 +540,7 @@ metafile = true
 
 [[files]]
 file = "mods/dependency/fzzy-config.pw.toml"
-hash = "7063dd80e3d21a575e71f07ac11cc5c0cf4933ca6052006430e22524e1992cf2"
+hash = "1d4f9a1dcc7f912a2862ded95e03c374ac7de5dd9cda5c4845c77fa2380e5457"
 metafile = true
 
 [[files]]
@@ -560,7 +560,7 @@ metafile = true
 
 [[files]]
 file = "mods/dependency/integrated-api.pw.toml"
-hash = "280dd1792fbdd506c5185d9b60707ae34bcc7054a6a58c028cfa59bb0282568c"
+hash = "644c9c0fb07f06b602e99c886e964a03b0de3958a8154ec4b6c289b052b96fb2"
 metafile = true
 
 [[files]]
@@ -605,7 +605,7 @@ metafile = true
 
 [[files]]
 file = "mods/dependency/mantle.pw.toml"
-hash = "157e9d7144ad908259603e601d908ec74c0a3f83e625b95d68977856ded28fb2"
+hash = "16ba748902b52b5febbdf7226928be8b8fb165549d22b184b30358a95419cb2a"
 metafile = true
 
 [[files]]
@@ -780,7 +780,7 @@ metafile = true
 
 [[files]]
 file = "mods/equipment/fantasy-armor.pw.toml"
-hash = "68f8d778e53c44de8258f791ba2e258ea2b817eb1cfba111e8b923d0f229a2fb"
+hash = "b2460e584cdae2e8e82160aafadb246b669ba9735e1b0ce61331321f7de3e9d7"
 metafile = true
 
 [[files]]
@@ -870,7 +870,7 @@ metafile = true
 
 [[files]]
 file = "mods/mechanics/cold-sweat.pw.toml"
-hash = "2d3a7a8a90dfba648888fd42b24ed86659569c02e0cc8e47e657884a8fbc5c44"
+hash = "1888714b6c0c1f1979c57a39691d306fb71aae19ea6f28e81055fcba7251943b"
 metafile = true
 
 [[files]]
@@ -1000,7 +1000,7 @@ metafile = true
 
 [[files]]
 file = "mods/mechanics/thirst-was-reclaimed.pw.toml"
-hash = "35b2c164c90b7d15f21d673e83e35d5d6923565fe17ecfd7f01e22acb5f25538"
+hash = "a5e917fa956d81b5ac1b5380bca50263f25567bf7e139cc164eff00e8536affd"
 metafile = true
 
 [[files]]
@@ -1030,12 +1030,12 @@ metafile = true
 
 [[files]]
 file = "mods/mechanics/xaeros-minimap.pw.toml"
-hash = "534bb6e48bd9e80b0902b34859b790e2699fb7585c142485ab431f97b958bf49"
+hash = "05c06dac8be94460b57eea075f72aa0a2b35e017efa7c65400f590e337f98a31"
 metafile = true
 
 [[files]]
 file = "mods/mechanics/xaeros-world-map.pw.toml"
-hash = "08bea70fd460ced8b0fefc4e1505aed2a31d7df108bca714e0cafce491167d14"
+hash = "f25beca0b512407ca29c4baa0f66e16aa85cd51671b7029199ae561bc80415a6"
 metafile = true
 
 [[files]]
@@ -1210,7 +1210,7 @@ metafile = true
 
 [[files]]
 file = "mods/misc/loot-integrations-hopo-better-mineshaft-ruins.pw.toml"
-hash = "ca3ce1038013d54f1daf72395d5786fb038c4be7b5c26b3dbe5a7df140c720ee"
+hash = "52862570e943534c0bde3303fc81ebfea65825cdde39b359aa71cefe454711a2"
 metafile = true
 
 [[files]]
@@ -1310,7 +1310,7 @@ metafile = true
 
 [[files]]
 file = "mods/misc/simple-voice-chat.pw.toml"
-hash = "04c02e7ad3779ab35561f6ecae355b675ff7a97d218f4c2ba8546e8155851983"
+hash = "3cedf4c401e97784b9eeb3f50bd94b625b1f70f61d30c8260ccbaae460047a56"
 metafile = true
 
 [[files]]
@@ -1625,7 +1625,7 @@ metafile = true
 
 [[files]]
 file = "mods/performance/radium-re-reforged.pw.toml"
-hash = "a93d1b57bdc50662fefffbf8472c02f1179116ef2c0c7b590d96331ecadce76e"
+hash = "9a4ebfbedc903532e0d342e65003f7342be6ec15ebf0321f29406e52e68fba79"
 metafile = true
 
 [[files]]
@@ -1900,7 +1900,7 @@ metafile = true
 
 [[files]]
 file = "mods/utilities/everfurnace.pw.toml"
-hash = "d480efe62ce0bf78ab729dc1736d2761fe29f5269d116bf85729ce166fd4376d"
+hash = "ec442989367345b083302fd512894f6f11d78dd58da922a65b48964d4dc7174c"
 metafile = true
 
 [[files]]
@@ -2917,4 +2917,4 @@ hash = "2847a1a48f81ec73846f056d05ee099d0c8bf1e1d22d6b88807fe1c1ad573681"
 
 [[files]]
 file = "update.txt"
-hash = "164c1fe330e53ae928326363518b5261e2020c1b0f7a71f4ee800b08dc5d1a43"
+hash = "bffcd31c3d0efc52498d3cada5fced4d43ff544ec1417cd52d0e25c0e49f96ea"

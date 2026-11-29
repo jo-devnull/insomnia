@@ -1,13 +1,13 @@
 name = "Explosive Enhancement: Reforged"
-filename = "../explosiveenhancement-forge-1.20.1-1.1.0-client.jar"
+filename = "../explosiveenhancement-1.2.0.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/r0camchr/versions/WZmrfQAK/explosiveenhancement-forge-1.20.1-1.1.0-client.jar"
-hash-format = "sha1"
-hash = "fcea37ff4cbd3302e0f1976264c98c8e874d713b"
+url = "https://cdn.modrinth.com/data/r0camchr/versions/UkoG8ZFw/explosiveenhancement-1.2.0.jar"
+hash-format = "sha512"
+hash = "5e7b0446896dde8611cb41522ef9dfec5a19fa54f1f9395abe8e2e993d5dd64265b2c0da46c559552c0fc8bd42c380eaa1b97baf571f34e3981559233ee4a98f"
 
 [update]
 [update.modrinth]
 mod-id = "r0camchr"
-version = "WZmrfQAK"
+version = "UkoG8ZFw"
