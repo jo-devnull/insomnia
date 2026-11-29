@@ -239,6 +239,11 @@ hash = "e0c383194099d996c26bd15c2f67568efcdd60b0ba426514aeb8f34b779f9972"
 metafile = true
 
 [[files]]
+file = "mods/decoration/adaptive-skin-weathering.pw.toml"
+hash = "17070623bc39cef0edd8da1cb112e8fc16939aed3317e9a6db37eb1d82a9ea47"
+metafile = true
+
+[[files]]
 file = "mods/decoration/amendments.pw.toml"
 hash = "a35c951740f75f9658f5cbc5cc22b796ea362bdfc454eb7e732acfc5b9a9102d"
 metafile = true
@@ -909,11 +914,6 @@ hash = "6aef066919582cf3a62ef3277c9410ec3f00541820d1a797edb3c70aee240865"
 metafile = true
 
 [[files]]
-file = "mods/mechanics/immersive-fluids.pw.toml"
-hash = "8ca90b26fa9c308af4c788d2c0d0f1d1d682187188a955e012bfaf36aaa51d6d"
-metafile = true
-
-[[files]]
 file = "mods/mechanics/irons-spells-n-spellbooks.pw.toml"
 hash = "c3fbab6b81298371b0b51642453f5e0808b73f4c97e9d55233018de87cfdf998"
 metafile = true
@@ -1011,6 +1011,11 @@ metafile = true
 [[files]]
 file = "mods/mechanics/vanillabackport.pw.toml"
 hash = "fcf68dea301b6e45cdad1da29e9a3c230f1faf245441c81cc78c8fae16e9545b"
+metafile = true
+
+[[files]]
+file = "mods/mechanics/water-flow.pw.toml"
+hash = "4bebd33347b0476b116ed4451e680393a13c5b982a91d85b825f32ee286f2099"
 metafile = true
 
 [[files]]
@@ -1256,11 +1261,6 @@ metafile = true
 [[files]]
 file = "mods/misc/pick-up-notifier.pw.toml"
 hash = "f5c825f17af15693d96da83506fe030ac5cafd6777d063273e857b71edc2652d"
-metafile = true
-
-[[files]]
-file = "mods/misc/picker-upper.pw.toml"
-hash = "8677d09f6c09d6486fcee2fc7042cd2a306c31460d37aacd6e836efb32038443"
 metafile = true
 
 [[files]]

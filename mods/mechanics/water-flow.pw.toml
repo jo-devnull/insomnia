@@ -1,0 +1,15 @@
+name = "water-flow"
+filename = "../waterflow-0.2.4-1.20.1-forge.jar"
+side = "both"
+
+[download]
+url = "https://github.com/jo-devnull/water-flow/releases/download/v0.2.4-1.20.1-forge/waterflow-0.2.4-1.20.1-forge.jar"
+hash-format = "sha256"
+hash = "ec7f48e998349e63f90cb47cd47eb485bb1161edc7714ca5f497a4f8e59da1a7"
+
+[update]
+[update.github]
+branch = "1.20.1-forge"
+regex = "^.+(?<!-api|-dev|-dev-preshadow|-sources)\\.jar$"
+slug = "jo-devnull/water-flow"
+tag = "v0.2.4-1.20.1-forge"

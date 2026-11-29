@@ -1,0 +1,13 @@
+name = "[ASW] Adaptive Skin Weathering"
+filename = "../skin-weathering-forge-1.2.2-1.20.1-forge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/N9ck9GFB/versions/9dwa9CO9/skin-weathering-forge-1.2.2-1.20.1-forge.jar"
+hash-format = "sha512"
+hash = "7b6d3fd0e1c9db09efa01c1dc7ffff98fb4b63ae3fa59296bb4d9e5564eff91526331e56af934212d9da983a6e5b583b22f0b12d3857b5eabfc3c3bfa3baf6d1"
+
+[update]
+[update.modrinth]
+mod-id = "N9ck9GFB"
+version = "9dwa9CO9"
