@@ -1115,7 +1115,7 @@ metafile = true
 
 [[files]]
 file = "mods/misc/everfurnace.pw.toml"
-hash = "d9f0f53c4d3a35fd68e64c768f04d7253335df4a870a821cfc59c42f2befdc0a"
+hash = "7667fefb02851ad70c5d0d126e35f09619501dac0eb555a9a748a0ea7275c548"
 metafile = true
 
 [[files]]
@@ -2741,7 +2741,7 @@ hash = "6e6a07bd07907a571751d4f54a466aeb0e1f04f585f7014cfe6ae23928929ee0"
 
 [[files]]
 file = "packs/datapacks/cherry-villages.pw.toml"
-hash = "ebd2d7b9f6991d780b9b3d1c8fd5f549ac1886ce9459d67c7f6a5aae4f1c3ad4"
+hash = "b8648d1050a181a9992b8a6a61a9400da186a4d9e085131bd504b1c986f98966"
 metafile = true
 
 [[files]]
@@ -2791,17 +2791,17 @@ metafile = true
 
 [[files]]
 file = "packs/resources/gentler-weather-sounds.pw.toml"
-hash = "dbcf037cfc9dbbc387d2689cee6693896cedf9b632a4047d6163eaa115b29f61"
+hash = "ee16d89388c43322e39f55d4054cd9077a5d421ed34b47b689643c38854e96f5"
 metafile = true
 
 [[files]]
 file = "packs/resources/hyper-punchy.pw.toml"
-hash = "c1a500647c961f03e2e7b52364e1deefc860f56a6fe340355a04d7b04d05e111"
+hash = "6154dd5a5c1deabd6dee5097240c58412d1492191b492590c1094617e8947c73"
 metafile = true
 
 [[files]]
 file = "packs/resources/immersive-interfaces-mod-support-unofficial.pw.toml"
-hash = "7dbb2f26e3c377246915313c203a9389641d1f7187f91084cc74a1a5fa8cfeff"
+hash = "9f71ccecf5fed6a771cbea43a8c0e55a4c2803ecc93d81d89d5bbe8f4a678520"
 metafile = true
 
 [[files]]
@@ -2816,7 +2816,7 @@ metafile = true
 
 [[files]]
 file = "packs/resources/shrimps-immersive-interfaces.pw.toml"
-hash = "778b249b3c633efca0089373bf8c8cd07a3ec9effc86542f87ec064a42e021b7"
+hash = "f2eda074912a2de9682f40ee4dd626e63b42dd7e36c6a8a40aff3d64953fedaf"
 metafile = true
 
 [[files]]
@@ -2831,7 +2831,7 @@ metafile = true
 
 [[files]]
 file = "packs/resources/unique-dark.pw.toml"
-hash = "ee565e768b63bd488c7a41b34da67bf340ad3308b1eb80f8c11c7ff27e215ebf"
+hash = "3464bcc2423a3e32e9d17115355c7a703428e884bb00e4fabc8b26db2af7e1a9"
 metafile = true
 
 [[files]]
@@ -2856,13 +2856,13 @@ metafile = true
 
 [[files]]
 file = "packs/shaders/complementary-reimagined-options.pw.toml"
-hash = "fbb4255bfde7ba178c7761a1afea3cc0c38a5667523b9ccd0603443742c71e6d"
+hash = "2bd23b93d4d428017a778d82d4ca8a210db3ad4bc7479a82bc23d8420819a537"
 metafile = true
 preserve = true
 
 [[files]]
 file = "packs/shaders/complementary-reimagined.pw.toml"
-hash = "2375aa595cd28589f007c9a85b54aaaf1f1cc2ffc54bf3d7ea00563817b0da47"
+hash = "5c17de8161b06a10dbd8e59645e7d7edfc583054009b5a787086d5f4fb1a77f1"
 metafile = true
 
 [[files]]
@@ -2878,13 +2878,13 @@ metafile = true
 
 [[files]]
 file = "packs/shaders/i-like-vanilla-options.pw.toml"
-hash = "645a8e93d8d5a0ff5bc9ebf20830f4be9d429103c7e872f4a694212844d50634"
+hash = "726332ab3fac6e045ff6c87a66fcda472f9193ce48988fa5ef46273853dafb7e"
 metafile = true
 preserve = true
 
 [[files]]
 file = "packs/shaders/i-like-vanilla.pw.toml"
-hash = "593fd0bcd413a6a9e56358eca2e1c309afaca4c671fa41bd6991fd60bc766bc3"
+hash = "48c08db0619a6acef520439c96e96240d4920a07b93d8355678aded35f4417fb"
 metafile = true
 
 [[files]]
