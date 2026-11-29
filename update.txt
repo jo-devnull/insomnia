@@ -13,7 +13,6 @@
 + Entity Culling: ../entityculling-forge-1.11.2-mc1.20.1.jar -> entityculling-forge-1.12.2-mc1.20.1.jar
 + Iron's Spells 'n Spellbooks: ../irons_spellbooks-1.20.1-3.16.3.jar -> irons_spellbooks-1.20.1-3.16.4.jar
 + CorgiLib: ../Corgilib-Forge-1.20.1-4.0.3.5.jar -> Corgilib-Forge-1.20.1-4.0.3.6.jar
-
 + M.R.U: ../mru-1.0.33+1.20.1-forge.jar -> mru-1.0.41+1.20.1-forge.jar
 + Immersive Armors: ../immersive_armors-1.7.2+1.20.1-forge.jar -> immersive_armors-1.7.3+1.20.1-forge.jar
 + Underlay: ../underlay-1.0.4-hotfix.1-forge-mc1.20.1.jar -> underlay-1.0.5-forge-mc1.20.1.jar
@@ -28,29 +27,21 @@
 + Structure Layout Optimizer: ../structure_layout_optimizer-forge-1.0.11.jar -> structure_layout_optimizer-forge-1.0.12.jar
 + Enhanced Celestials 2: Default Lunar Events: ../Enhanced-Celestials-2-Default-Lunar-Events-Forge-1.20.1-1.0.0.6.jar -> Enhanced-Celestials-2-Default-Lunar-Events-Forge-1.20.1-1.0.0.7.jar
 + Iron's Lib: ../irons_lib-1.20.1-2.1.0.jar -> irons_lib-1.20.1-2.4.0.jar
-
-Update skipped for pinned mod Item Descriptions
-Update skipped for pinned mod Aquamirae
-Complementary Shaders - Reimagined: ../../shaderpacks/ComplementaryReimagined_r5.9.zip -> ComplementaryReimagined_r5.10.zip
-Immersive Interfaces - Mod Support Unofficial: ┬º6Immersive_Interfaces_Modded.zip -> ┬º6Immersive_Interfaces_Modded.zip
-ChickensShed: ../chickensshed-1.4.0-0.jar -> chickensshed-2.0.0+1.20.1.jar
-Create: Power Grid: ../powergrid-mc1.20.1-0.6.1.jar -> powergrid-mc1.20.1-0.6.2.jar
-Berezka's library: ../berezka_api-1.2.9.6-forge-1.20.1.jar -> berezka_api-1.2.9.7.1-forge-1.20.1.jar
-Connectivity: ../connectivity-1.20.1-7.6.jar -> connectivity-1.20.1-7.7.jar
-Update skipped for pinned mod Blueprint
-Update skipped for pinned mod Sooty Chimneys
-MCA: Quests: ../mcaquests-1.6.5.jar -> mcaquests-1.9.0.jar
-No Hostiles Around Campfire: ../nohostilesaroundcampfire-1.20.1-7.5.jar -> nohostilesaroundcampfire-1.20.1-8.1.jar
-Guide Shelf: ../guide_shelf-1.3.3.jar -> guide_shelf-1.3.8.jar
-AzureLib: ../azurelib-neo-1.20.1-3.1.12.jar -> azurelib-neo-1.20.1-3.2.11.jar
-Vanilla Backport: ../VanillaBackport-forge-1.20.1-1.1.7.10.jar -> VanillaBackport-forge-1.20.1-1.2.2.jar
-
-The Witch: ../thewitch-2.1.3.jar -> thewitch-2.2.0.jar
-Puzzles Lib: ../PuzzlesLib-v8.1.33-1.20.1-Forge.jar -> PuzzlesLib-v8.1.36-1.20.1-Forge.jar
-Chef's Delight [Forge] - Farmer's Delight Villagers: ../chefsdelight-1.0.4-forge-1.20.1.jar -> chefs-delight-1.0.5-forge-1.20.1.jar
-The Grave Scrolls (forge/neoforge): ../TGS-1.0.3-forge-1.20.1.jar -> TGS-1.1-mcForge1.20.1.jar
-Nyctophobia (Forge): ../nyctophobia-forge-mc1.20.1-2.0.0.jar -> nyctophobia-forge-mc1.20.1-2.0.1.jar
-Homesteads - Villager Expansion & New Professions: ../homesteads-2.0.1-for-forge-1.20.1.jar -> homesteads-3.0.0-for-forge-1.20.1.jar
++ ChickensShed: ../chickensshed-1.4.0-0.jar -> chickensshed-2.0.0+1.20.1.jar
++ Create: Power Grid: ../powergrid-mc1.20.1-0.6.1.jar -> powergrid-mc1.20.1-0.6.2.jar
++ Berezka's library: ../berezka_api-1.2.9.6-forge-1.20.1.jar -> berezka_api-1.2.9.7.1-forge-1.20.1.jar
++ Connectivity: ../connectivity-1.20.1-7.6.jar -> connectivity-1.20.1-7.7.jar
++ MCA: Quests: ../mcaquests-1.6.5.jar -> mcaquests-1.9.0.jar
++ No Hostiles Around Campfire: ../nohostilesaroundcampfire-1.20.1-7.5.jar -> nohostilesaroundcampfire-1.20.1-8.1.jar
++ Guide Shelf: ../guide_shelf-1.3.3.jar -> guide_shelf-1.3.8.jar
++ AzureLib: ../azurelib-neo-1.20.1-3.1.12.jar -> azurelib-neo-1.20.1-3.2.11.jar
++ Vanilla Backport: ../VanillaBackport-forge-1.20.1-1.1.7.10.jar -> VanillaBackport-forge-1.20.1-1.2.2.jar
++ The Witch: ../thewitch-2.1.3.jar -> thewitch-2.2.0.jar
++ Puzzles Lib: ../PuzzlesLib-v8.1.33-1.20.1-Forge.jar -> PuzzlesLib-v8.1.36-1.20.1-Forge.jar
++ Chef's Delight [Forge] - Farmer's Delight Villagers: ../chefsdelight-1.0.4-forge-1.20.1.jar -> chefs-delight-1.0.5-forge-1.20.1.jar
++ The Grave Scrolls (forge/neoforge): ../TGS-1.0.3-forge-1.20.1.jar -> TGS-1.1-mcForge1.20.1.jar
++ Nyctophobia (Forge): ../nyctophobia-forge-mc1.20.1-2.0.0.jar -> nyctophobia-forge-mc1.20.1-2.0.1.jar
++ Homesteads - Villager Expansion & New Professions: ../homesteads-2.0.1-for-forge-1.20.1.jar -> homesteads-3.0.0-for-forge-1.20.1.jar
 MonoLib: ../monolib-forge-1.20.1-4.1.0.jar -> monolib-forge-1.20.1-4.1.2.jar
 Loot Integrations: Randomized Loot Compatibility: ../lootintegrations_vanilla-1.7.jar -> lootintegrations_vanilla-1.8.jar
 Moonlight Lib: ../moonlight-1.20-2.16.35-forge.jar -> moonlight-1.20-2.16.39-forge.jar
@@ -60,7 +51,6 @@ One Enough Lib: ../OELib-forge-1.20.1-0.2.4.1.jar -> oelib-forge-1.20.1-0.3.2.ja
 Saint's Dragons: ../saintsdragons-0.9.52+forge-1.20.1.jar -> saintsdragons-0.9.88+forge-1.20.1.jar
 ParCool+ / Compatibility Addon: ../ParCool-CompatibilityAddon-1.20.1-3.4.1.5-1.1.jar -> ParCool-CompatibilityAddon-1.20.1-4.0.1.3-1.0.jar
 Picture Mode: ../picturemode-forge-1.1.6+1.20.1.jar -> picturemode-forge-1.1.8-1.20.1.jar
-
 Structure Essentials: ../structureessentials-1.20.1-5.0.jar -> structureessentials-1.20.1-5.1.jar
 Lios Hobbit Hill Village: ../hobbit_hill_village-0.0.4.jar -> hobbit_hill_village-0.0.5.jar
 Loot Integrations: ../lootintegrations-1.20.1-4.7.jar -> lootintegrations-1.20.1-4.9.jar
@@ -76,7 +66,6 @@ Platform: ../Platform-forge-1.20.1-1.3.4.jar -> Platform-forge-1.20.1-1.4.2.jar
 Cupboard: ../cupboard-1.20.1-4.1.jar -> cupboard-1.20.1-4.2.jar
 Sturdy Farmland - Growth Edition: ../dew_drop_farmland_growth-9.0.jar -> dew_drop_farmland_growth-10.0.jar
 Xaero's World Map: ../xaeroworldmap-forge-1.20.1-1.46.0.jar -> xaeroworldmap-forge-1.20.1-1.47.0.jar
-
 One Enough Item: ../OneEnoughItem-1.0.8.jar -> OneEnoughItem-forge-1.20.1-1.0.10.jar
 Integrated API: ../integrated_api-forge-1.20.1-1.8.0.jar -> integrated_api-forge-1.20.1-1.10.0.jar
 Loot Integrations: Hopo Better Mineshaft, Ruins & Portals: ../lootintegrations_hopo-1.6.jar -> lootintegrations_hopo-1.7.jar
@@ -92,6 +81,5 @@ ItemPhysic Full: ../ItemPhysic_FORGE_v1.8.13_mc1.20.1.jar -> ItemPhysic_FORGE_v1
 MCA Reborn [Fabric/Forge]: ../minecraft-comes-alive-7.7.1-beta.3+1.20.1-universal.jar -> minecraft-comes-alive-7.7.1-beta.6-1.20.1-universal.jar
 Mantle: ../Mantle-1.20.1-1.11.117.jar -> Mantle-1.20.1-1.11.128.jar
 CraftedCore: ../craftedcore-5.8.2.jar -> craftedcore-5.8.3.jar
-
 Loot Integrations: Better Archeology: ../lootintegrations_betterarcheology-1.2.jar -> lootintegrations_betterarcheology-1.4.jar
 Do you want to update? [Y/n]: Cancelled!

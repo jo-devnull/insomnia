@@ -1,13 +1,13 @@
 name = "The Grave Scrolls (forge/neoforge)"
-filename = "../TGS-1.0.3-forge-1.20.1.jar"
+filename = "../TGS-1.1-mcForge1.20.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "200611557b8eb7b7aa315ccfeb7ad60040bd452d"
+hash = "b31485f50986e54d86d89229a359e6d84938d61a"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8278164
+file-id = 9203980
 project-id = 1448844

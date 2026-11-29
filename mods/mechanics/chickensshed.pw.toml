@@ -1,13 +1,13 @@
 name = "ChickensShed"
-filename = "../chickensshed-1.4.0-0.jar"
+filename = "../chickensshed-2.0.0+1.20.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/cRJuLZ2D/versions/9FWMCfcm/chickensshed-1.4.0-0.jar"
+url = "https://cdn.modrinth.com/data/cRJuLZ2D/versions/dcJoAHd6/chickensshed-2.0.0%2B1.20.1.jar"
 hash-format = "sha512"
-hash = "4f44fb78323746311c4d061b70298d60c82a456f52af627d13f3fdb312a81674d7f0713b24160a739500a4562bdb9f32ac8352cdfc68edf8f160bf56fda4dd7b"
+hash = "296922187b3897d569d184c48d14a43137ee380919453180482e50a2939ff7c99e6d10a77eba4a318436195c546427a002baa5d28daf43915b54827e701ede6c"
 
 [update]
 [update.modrinth]
 mod-id = "cRJuLZ2D"
-version = "9FWMCfcm"
+version = "dcJoAHd6"

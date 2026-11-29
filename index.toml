@@ -195,7 +195,7 @@ metafile = true
 
 [[files]]
 file = "mods/cooking/chefs-delight-forge.pw.toml"
-hash = "3f7c73900b4a86f08bf5dd413fe4bb104d0ddbc76c4b73e82802603bdfff5a74"
+hash = "05dd3cb8dac4da42a5d849968bd6b222d7fef575acfca82e07269c1f0ac488d8"
 metafile = true
 
 [[files]]
@@ -395,7 +395,7 @@ metafile = true
 
 [[files]]
 file = "mods/dependency/azurelib.pw.toml"
-hash = "49097d9dfce3715506af1c772e5f4165eabcdc6d0a7de721ffa4a854e04657aa"
+hash = "bc75f36c3d55c8d1d7bf9fe43df6afc7464532b18e507923f48c91ad2105a9f3"
 metafile = true
 
 [[files]]
@@ -410,7 +410,7 @@ metafile = true
 
 [[files]]
 file = "mods/dependency/berezka-library.pw.toml"
-hash = "4e65bf6e7d0a3e22be6c9c005a235b8540bd42641739226a42dde731565e3895"
+hash = "958f5e00a064a8a9f59343e8542aa8cc4829caff73a700aec0070846e868160d"
 metafile = true
 
 [[files]]
@@ -685,7 +685,7 @@ metafile = true
 
 [[files]]
 file = "mods/dependency/puzzles-lib.pw.toml"
-hash = "055026d513dc709712674d3b91f9000f396aa9abf45a4955dee3eb19e317587d"
+hash = "2f494862f17f4fa8fe6e635e7861226af159848403661e18792e7bdb8336727e"
 metafile = true
 
 [[files]]
@@ -865,7 +865,7 @@ metafile = true
 
 [[files]]
 file = "mods/mechanics/chickensshed.pw.toml"
-hash = "4fc370e18a773c82bfc806bbfb188d5c391d0a12d5472ecde106dff590ad297d"
+hash = "7a7d1b55396a64e5807ddb87f5204aba9b63858b9c9961f9a7df88f383e82a86"
 metafile = true
 
 [[files]]
@@ -925,7 +925,7 @@ metafile = true
 
 [[files]]
 file = "mods/mechanics/mca-quests.pw.toml"
-hash = "c78debeb693e8b241ed8e71d2824576bf7c5ee1bf9a0c469e01aaad605bbf29c"
+hash = "7aef8a19ca6427a23be08dbb4dc0eb363670eb78469a55226b6b6bc6710155d7"
 metafile = true
 
 [[files]]
@@ -935,7 +935,7 @@ metafile = true
 
 [[files]]
 file = "mods/mechanics/no-hostiles-around-campfire.pw.toml"
-hash = "4bfa0e4c7fd7aad6e076e1ac7fcd0b63dfe803fb1c2826bec4f976c904c94af9"
+hash = "275c8c6c5b21c4de7cbf6100ab7feffed41bff2a20e5aaeaa68a4cb4592407c2"
 metafile = true
 
 [[files]]
@@ -1155,7 +1155,7 @@ metafile = true
 
 [[files]]
 file = "mods/misc/grave-scroll.pw.toml"
-hash = "611a5acd857c81222ff3ca8a36a35fe2161b8d8fb8ae7ef5428d2c12e6220337"
+hash = "68e4b4534720bfb173ff1fcc6dba99085d253ae3736209789af42e24c9b2b243"
 metafile = true
 
 [[files]]
@@ -1250,7 +1250,7 @@ metafile = true
 
 [[files]]
 file = "mods/misc/patchouli-library.pw.toml"
-hash = "4f55d50cee1395580487d9d5ecbe922d7c8407961be4781bf2fbd77a1cc21911"
+hash = "7b1deb53434a584e977529a6e5da2dc452c3766120814b4012f8be4d30407c80"
 metafile = true
 
 [[files]]
@@ -1480,7 +1480,7 @@ metafile = true
 
 [[files]]
 file = "mods/mobs/the-witch.pw.toml"
-hash = "5279d4b9263d26be5dc1569fca89502f3c334ff155e4c5883a16a907104c8617"
+hash = "334dc8c3eaf185e56130a278fdf89301a038364a85f979d037adca8d085fed80"
 metafile = true
 
 [[files]]
@@ -1540,7 +1540,7 @@ metafile = true
 
 [[files]]
 file = "mods/performance/connectivity.pw.toml"
-hash = "534e0e61295910efa5001430641a8b1720905e6e02b3df7585edfb8dd430ff50"
+hash = "11f2a9d11c51b30570bc1a92ec0e5cd1fe4f716d3f81819e7af5c36cbfe1f426"
 metafile = true
 
 [[files]]
@@ -1700,7 +1700,7 @@ metafile = true
 
 [[files]]
 file = "mods/structures/homesteads.pw.toml"
-hash = "0c85b01624ba7b73431ff3fd7a4cda3571b2bc2d30d3646e46fd50dc2d7e7f29"
+hash = "57c9b697c1c7639097cf66ba215a85da4fb777937e8037bf3f06ef73bfe1e90e"
 metafile = true
 
 [[files]]
@@ -1840,7 +1840,7 @@ metafile = true
 
 [[files]]
 file = "mods/technology/power-grid.pw.toml"
-hash = "1e4705e4d5a0a25d0b59710e1796003cf4d49438e53dc03271c57f3316ec6543"
+hash = "7cb76b8bbd8ebdddcaff1983a388bcefb7f6b6e3ff7d7236a72d74bd33b995c2"
 metafile = true
 
 [[files]]
@@ -2025,7 +2025,7 @@ metafile = true
 
 [[files]]
 file = "mods/world/nyctophobia-forge.pw.toml"
-hash = "e98961748f7295dff491506d46a1afe989821cda713b5bfa38c6088528de2594"
+hash = "4262b2ac00e5313212f47c8ab4cfff71af8471a38c722f37af009bcbb2f93ad1"
 metafile = true
 
 [[files]]
@@ -2917,4 +2917,4 @@ hash = "2847a1a48f81ec73846f056d05ee099d0c8bf1e1d22d6b88807fe1c1ad573681"
 
 [[files]]
 file = "update.txt"
-hash = "c55a90ec2686614f9a147af714f312157777a287757d7213508e68e2891bf80a"
+hash = "80c7d32a65d7426b16f40f4b98df22d732f675e9c8933003c8c304c8448c0dbe"

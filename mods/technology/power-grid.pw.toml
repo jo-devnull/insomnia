@@ -1,13 +1,13 @@
 name = "Create: Power Grid"
-filename = "../powergrid-mc1.20.1-0.6.1.jar"
+filename = "../powergrid-mc1.20.1-0.6.2.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "f6568e35021616ba25d9fbf4c5c02bdbd56730b0"
+hash = "e29587d7049786465c0b4000c00300b4dff87f5a"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8738573
+file-id = 8880703
 project-id = 1321420

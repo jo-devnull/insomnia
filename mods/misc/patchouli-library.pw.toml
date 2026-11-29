@@ -1,13 +1,13 @@
 name = "Guide Shelf"
-filename = "../guide_shelf-1.3.3.jar"
+filename = "../guide_shelf-1.3.8.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "bcb99323ba820e861f653387da36866e3c0fda6a"
+hash = "74b1aababbfabfbea84d3082b9728f4765d02709"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8815311
+file-id = 9265200
 project-id = 1500922

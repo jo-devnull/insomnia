@@ -1,13 +1,13 @@
 name = "No Hostiles Around Campfire"
-filename = "../nohostilesaroundcampfire-1.20.1-7.5.jar"
+filename = "../nohostilesaroundcampfire-1.20.1-8.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "70edb42e515027c2883ba1bfbdd18f944d5ac809"
+hash = "9a91f035bfa3def7f92774a6d6bb1784ae55409f"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8341141
+file-id = 9374484
 project-id = 347394
