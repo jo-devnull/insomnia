@@ -182,11 +182,7 @@ hash = "9036ca65ec3c3f91331ad698b195d6de2a81cf5ecee1adcdcc59d451fc713efd"
 
 [[files]]
 file = "emi.json"
-hash = "90fe7e9b643b074e808a17cc615877b12581867082275400c6c96f2a4dc5a07b"
-
-[[files]]
-file = "mods.md"
-hash = "c0620a50d6cb84aa480b549c69307a4e3aa392ccea9daa38ecd1ae4a713b7823"
+hash = "1c18f7e2070f43de183d97384e54481deb8f96bd725a67d63de2a7b275ef313f"
 
 [[files]]
 file = "mods/cooking/brewin-and-chewin.pw.toml"
@@ -591,6 +587,11 @@ metafile = true
 [[files]]
 file = "mods/dependency/mantle.pw.toml"
 hash = "16ba748902b52b5febbdf7226928be8b8fb165549d22b184b30358a95419cb2a"
+metafile = true
+
+[[files]]
+file = "mods/dependency/mezzconfig.pw.toml"
+hash = "a9e3cc2013186e252dbc39ae35b4edfbf721f24c455e4f52a007494e16f612db"
 metafile = true
 
 [[files]]
@@ -1140,7 +1141,7 @@ metafile = true
 
 [[files]]
 file = "mods/misc/insomnia-tweaks.pw.toml"
-hash = "8241c7e2e8c138d7df58c19b40c2e68a3c3a781e139b99120ebef96df5990f37"
+hash = "c8c57885f6aafd60cc7c86385314be0e58a4823e22bf6d294d268271057cfca9"
 metafile = true
 
 [[files]]
@@ -1864,6 +1865,11 @@ hash = "b60a704def5b23aed6139adcd5ab9b467fdfcb791bb98807555575c7e9aadac1"
 metafile = true
 
 [[files]]
+file = "mods/utilities/emi-tweaks.pw.toml"
+hash = "31b01f27a018d7df87464b2f0d1204e8a2dc993cb4918123122bf1d4558229f9"
+metafile = true
+
+[[files]]
 file = "mods/utilities/emi.pw.toml"
 hash = "7aaf1a05a212b41499767dfa5fde91598f0904fb23add0d4c1fccb64f4e50de1"
 metafile = true
@@ -2252,7 +2258,7 @@ hash = "738f650273a94c83ee35d048c88f291db4839a32d9a882bb3075df3264e33d78"
 
 [[files]]
 file = "packs/bundled/insomnia/data/category/tags/items/armor.json"
-hash = "dda48f8dacaa1adcbcdaf3acca414c849987ef8e3f463064242c1011f040755f"
+hash = "49b4882e70cd4db85616455b26a8886ea50002ac13eb6a16e630db3f010e3e7d"
 
 [[files]]
 file = "packs/bundled/insomnia/data/category/tags/items/block_decoration.json"

@@ -1,87 +1,32 @@
 {
-  "favorites": [
-    {
-      "stack": "#item:category:workbench"
-    },
-    {
-      "stack": "#item:category:functional_blocks"
-    },
-    {
-      "stack": "#item:category:cooking"
-    },
-    {
-      "stack": "#item:category:foods"
-    },
-    {
-      "stack": "#item:category:brewing"
-    },
-    {
-      "stack": "#item:category:medicine"
-    },
-    {
-      "stack": "#item:category:misc"
-    },
-    {
-      "stack": "#item:category:tools"
-    },
-    {
-      "stack": "#item:category:weapons"
-    },
-    {
-      "stack": "#item:category:armor"
-    },
-    {
-      "stack": "#item:category:enchanting"
-    },
-    {
-      "stack": "#item:category:witchcraft"
-    },
-    {
-      "stack": "#item:category:furniture"
-    },
-    {
-      "stack": "#item:category:decoration"
-    },
-    {
-      "stack": "#item:category:block_decoration"
-    },
-    {
-      "stack": "#item:category:storage"
-    },
-    {
-      "stack": "#item:category:engineering"
-    },
-    {
-      "stack": "#item:category:carpentry"
-    },
-    {
-      "stack": "#item:category:masonry"
-    },
-    {
-      "stack": "#item:category:construction"
-    },
-    {
-      "stack": "#item:category:metalworking"
-    },
-    {
-      "stack": "#item:category:farming"
-    },
-    {
-      "stack": "#item:category:archery"
-    },
-    {
-      "stack": "#item:category:fishing"
-    },
-    {
-      "stack": "#item:category:transport"
-    },
-    {
-      "stack": "item:minecraft:spruce_trapdoor"
-    },
-    {
-      "stack": "item:minecraft:birch_fence"
-    }
+  "categories": [
+    "category:workbench",
+    "category:functional_blocks",
+    "category:cooking",
+    "category:foods",
+    "category:brewing",
+    "category:medicine",
+    "category:misc",
+    "category:tools",
+    "category:weapons",
+    "category:armor",
+    "category:enchanting",
+    "category:witchcraft",
+    "category:furniture",
+    "category:decoration",
+    "category:block_decoration",
+    "category:storage",
+    "category:engineering",
+    "category:carpentry",
+    "category:masonry",
+    "category:construction",
+    "category:metalworking",
+    "category:farming",
+    "category:archery",
+    "category:fishing",
+    "category:transport"
   ],
+  "favorites": [],
   "lookup_history": [],
   "craft_history": [],
   "recipe_defaults": {

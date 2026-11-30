@@ -75,14 +75,6 @@
     "cataclysm:cursium_leggings",
     "cataclysm:cursium_boots",
     "cataclysm:monstrous_helm",
-    "cataclysm:bloom_stone_pauldrons",
-    "legendarysurvivaloverhaul:snow_boots",
-    "legendarysurvivaloverhaul:snow_helmet",
-    "legendarysurvivaloverhaul:snow_chestplate",
-    "legendarysurvivaloverhaul:snow_leggings",
-    "legendarysurvivaloverhaul:desert_boots",
-    "legendarysurvivaloverhaul:desert_helmet",
-    "legendarysurvivaloverhaul:desert_chestplate",
-    "legendarysurvivaloverhaul:desert_leggings"
+    "cataclysm:bloom_stone_pauldrons"
   ]
 }

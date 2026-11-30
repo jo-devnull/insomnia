@@ -1,0 +1,15 @@
+name = "emi-tweaks"
+filename = "../emi_tweaks-0.1.4-1.20.1-forge.jar"
+side = "both"
+
+[download]
+url = "https://github.com/jo-devnull/emi-tweaks/releases/download/v0.1.4-1.20.1-forge/emi_tweaks-0.1.4-1.20.1-forge.jar"
+hash-format = "sha256"
+hash = "7ff6ddf4783c75e949dbbf368a080b1c3d8a4b951f16a5832cbdb7bbb3d80937"
+
+[update]
+[update.github]
+branch = "forge/1.20.1"
+regex = "^.+(?<!-api|-dev|-dev-preshadow|-sources)\\.jar$"
+slug = "jo-devnull/emi-tweaks"
+tag = "v0.1.4-1.20.1-forge"

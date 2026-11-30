@@ -1,15 +1,15 @@
 name = "Insomnia Tweaks"
-filename = "../insomnia-0.5.1-BETA.jar"
+filename = "../insomnia-0.5.2-BETA.jar"
 side = "both"
 
 [download]
-url = "https://github.com/jo-devnull/insomnia-tweaks/releases/download/v0.5.1-BETA/insomnia-0.5.1-BETA.jar"
+url = "https://github.com/jo-devnull/insomnia-tweaks/releases/download/v0.5.2-BETA/insomnia-0.5.2-BETA.jar"
 hash-format = "sha256"
-hash = "1a7167b292327dca8cd7556432dbb21f1060e29fa84cf49b15622e71c34b54e6"
+hash = "0a0fc2e91eadfcab2b83c7d98d6893f5c1bac3e221a3c32ad1ccc65302a30b08"
 
 [update]
 [update.github]
 branch = "main"
 regex = "^.+(?<!-api|-dev|-dev-preshadow|-sources)\\.jar$"
 slug = "jo-devnull/insomnia-tweaks"
-tag = "v0.5.1-BETA"
+tag = "v0.5.2-BETA"
