@@ -1,0 +1,13 @@
+name = "Abandoned Tunnels"
+filename = "../abandonedtunnels-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "cc90fb0940c137983ba2cf402ad791926a7d547d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9097196
+project-id = 1733257

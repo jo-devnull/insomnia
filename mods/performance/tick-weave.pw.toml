@@ -1,0 +1,13 @@
+name = "Tick Weave"
+filename = "../tickweave-forge-1.20.1-2.1.17-hotfix.6-all.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "05195db3279d8e1e33aca05023d726230f37ef43"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9862795
+project-id = 1711611

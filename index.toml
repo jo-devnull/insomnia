@@ -85,6 +85,14 @@ file = "config/superior_ambience-client.json"
 hash = "52ddf5c4c461c7eedacc994293bd6d6da5b4ea6112a03df4f76805175d74d1e1"
 
 [[files]]
+file = "config/treechop-client.toml"
+hash = "ae1995c3bac2a03f767a2c8da6af75364f8a0fc8de6bd82334d05191d97bdc79"
+
+[[files]]
+file = "config/treechop-common.toml"
+hash = "aec46de1d0270e4e27dd5d58764d0666f2add777ed0456e529c71dd5405be780"
+
+[[files]]
 file = "config/xaero/lib/client.cfg"
 hash = "43ed9dbfa5b4d6f0f3d2e8c2ced17ad298164b22c68ff11d415257a39b074336"
 preserve = true
@@ -507,16 +515,6 @@ metafile = true
 [[files]]
 file = "mods/dependency/framework.pw.toml"
 hash = "0ec98e1b88b0c5ecdd83d732d38537fa24a1f21575ce68fff14f96c8c1e87b58"
-metafile = true
-
-[[files]]
-file = "mods/dependency/ftb-library-forge.pw.toml"
-hash = "56e3a7e874894759bb6c9b8dd2826ca2f900ac711042ec939939332508997282"
-metafile = true
-
-[[files]]
-file = "mods/dependency/ftb-teams-forge.pw.toml"
-hash = "b3cadc735e3099c25f1854215debde42bcc5700920071533a2ebb6b31dc8308f"
 metafile = true
 
 [[files]]
@@ -1035,11 +1033,6 @@ hash = "20f4bf659e94b3892fd0876032b938bc595845c8aa0252a525c16c31fadc396d"
 metafile = true
 
 [[files]]
-file = "mods/misc/certain-questing-additions.pw.toml"
-hash = "7c1609b0f29dbcf60fb71f0d7172765eac8fe1c679b4ff9e7eddf8b927ad1033"
-metafile = true
-
-[[files]]
 file = "mods/misc/comfortable-campfires.pw.toml"
 hash = "632fcc2d88d1358d4b7bdf7c739d6a80a4cb529b250010b16abcccc078ac292f"
 metafile = true
@@ -1107,21 +1100,6 @@ metafile = true
 [[files]]
 file = "mods/misc/friendly-fire.pw.toml"
 hash = "6e93945e54901d92aba7edf6c569a96a07685ac11a0308d5236ba5f9c5e85bbe"
-metafile = true
-
-[[files]]
-file = "mods/misc/ftb-filter-system.pw.toml"
-hash = "bb3657ad6a5ed2c7b690270085b136246294d3ed4670ffa38488f6dbb0667da6"
-metafile = true
-
-[[files]]
-file = "mods/misc/ftb-quests-forge.pw.toml"
-hash = "c43ef171719290496820864ccccdb927410a1c8e44f531c50134e0e9e5152fea"
-metafile = true
-
-[[files]]
-file = "mods/misc/ftb-xmod-compat.pw.toml"
-hash = "e6aa1b63dd24d7b8d77906a79cf1f9461e3ebc59a971b47200435befd5d32678"
 metafile = true
 
 [[files]]
@@ -1282,11 +1260,6 @@ metafile = true
 [[files]]
 file = "mods/misc/simple-voice-chat.pw.toml"
 hash = "3cedf4c401e97784b9eeb3f50bd94b625b1f70f61d30c8260ccbaae460047a56"
-metafile = true
-
-[[files]]
-file = "mods/misc/sound-physics-remastered.pw.toml"
-hash = "37d4344715945f7e0cb723ca828d70cbdc45f5ee5282b100d646ca8a52c3ea59"
 metafile = true
 
 [[files]]
@@ -1630,6 +1603,11 @@ hash = "ed777a15d6936154186c41529e7d5d9e30bcf46ce388779be1f48a711ae736dd"
 metafile = true
 
 [[files]]
+file = "mods/performance/tick-weave.pw.toml"
+hash = "e5f8b740a181e085b0c62725c32ee8e0b64d76988a77f780e007daa696ab3151"
+metafile = true
+
+[[files]]
 file = "mods/performance/zfastnoise.pw.toml"
 hash = "625d388ba5b29ac96ec1a7e30fa6d875d82070be763bd7d5d753c7c543658328"
 metafile = true
@@ -1637,6 +1615,11 @@ metafile = true
 [[files]]
 file = "mods/structures/abandoned-structures.pw.toml"
 hash = "498c45b544b1dc66e2e00d98b42af54e572f73b8d1a43c96648ba6ec506f7c77"
+metafile = true
+
+[[files]]
+file = "mods/structures/abandoned-tunnels.pw.toml"
+hash = "7adc069a665a9476e281c8e7dcb36cece15e2522b50676a70705186c40199178"
 metafile = true
 
 [[files]]
