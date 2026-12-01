@@ -2830,7 +2830,7 @@ preserve = true
 
 [[files]]
 file = "packs/shaders/complementary-reimagined.pw.toml"
-hash = "5c17de8161b06a10dbd8e59645e7d7edfc583054009b5a787086d5f4fb1a77f1"
+hash = "4bf0d8afd0533a1b0a685796481b0dfd1ca40d2df1278a2a4d0d4071532e8caa"
 metafile = true
 
 [[files]]
